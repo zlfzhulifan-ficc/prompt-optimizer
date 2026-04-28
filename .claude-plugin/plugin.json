@@ -1,0 +1,6 @@
+{
+  "name": "prompt-optimizer",
+  "version": "1.0.0",
+  "description": "A Claude Code plugin for optimizing prompts",
+  "skills": ["skills/prompt-optimizer/SKILL.md"]
+}
